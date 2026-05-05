@@ -13,14 +13,9 @@
   </ItemGroup>
 
 	<ItemGroup>
-		<Content Include="Agents\Prompts\RecipeGeneratorAgent.md">
+		<Content Include="AI\Prompts\RecipeGeneratorAgent.md">
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</Content>
 	</ItemGroup>
-
-
-	<ItemGroup>
-    <Folder Include="Agents\Prompts\" />
-  </ItemGroup>
 
 </Project>

@@ -4,14 +4,14 @@ using Microsoft.Extensions.AI;
 using OllamaSharp;
 using System.Text.Json;
 
-namespace Meal.Agents
+namespace Meal.AI.Agents
 {
     public class RecipeGeneratorAgent
     {
         public string AgentName { get; set; } = "RecipeGeneratorAgent";
         private const string ModelName = "llama3.2";
         private const string UrlOllama = "http://localhost:11434";
-        private readonly string InstructionsFilePath = Path.Combine(AppContext.BaseDirectory, "Agents", "Prompts", "RecipeGeneratorAgent.md");
+        private readonly string InstructionsFilePath = Path.Combine(AppContext.BaseDirectory, "AI", "Prompts", "RecipeGeneratorAgent.md");
         private static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions
         {
             PropertyNameCaseInsensitive = true

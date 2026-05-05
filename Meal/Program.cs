@@ -1,4 +1,4 @@
-﻿using Meal.Agents;
+﻿using Meal.AI.Agents;
 
 Console.WriteLine("Write \"exit\" for exit application\n");
 
